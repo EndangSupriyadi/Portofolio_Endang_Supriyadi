@@ -16,7 +16,7 @@
           <div class="flex gap-x-4">
             <a target="#" :href="project.linkGithub">
               <button class="btn" style="color:white; background-color:#617d8b;">
-                Github
+                Lihat Project
               </button>
             </a>
           </div>

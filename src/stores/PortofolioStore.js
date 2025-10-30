@@ -5,6 +5,9 @@ import image3 from '../assets/staycation.png';
 import image4 from '../assets/be-reviewfilm.png';
 import image5 from '../assets/be-perpus.png';
 import image6 from '../assets/prediction.png';
+import image7 from '../assets/customerchurnanalyst.png';
+
+
 
 export const usePortofolioStore = defineStore('portofolio', () => {
     const projects = ref([ 
@@ -42,6 +45,13 @@ export const usePortofolioStore = defineStore('portofolio', () => {
     name: 'Analisis Prediksi Harga Emas',
     content: "menggunakan algoritma Random Forest, KNN dan Boosting",
     linkGithub: "https://github.com/EndangSupriyadi/Proyek_Pertama_Machine_Learning_Terapan.git"
+  },
+  {
+    id: 7,
+    img:image7,
+    name: 'Customer Churn Analyst',
+    content: "menggunakan dataset telco customer, dengan menggunakan tools : excel",
+    linkGithub: "https://www.linkedin.com/posts/endang-supriyadi_portofoliocustomer-churn-analystendang-activity-7387741779975938048-Zun1?utm_source=share&utm_medium=member_desktop&rcm=ACoAADke72gB_vSs-jQlpiZgivjvD6w_P_Grl2Y"
   }
     ]);
 
